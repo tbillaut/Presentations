@@ -36,6 +36,6 @@ Exec sum : Operational cybersecurity teams are constantly in a race against time
 
 ## Le village by CA / Tech leaders Society - Dec 2026
 
-[Le CISO face à l'accélération](https://github.com/tbillaut/Presentations/blob/main/Le_CISO_face_a_l_acceleration_Dec_2026.pdf)   
+[Le CISO face à l'accélération](https://github.com/tbillaut/Presentations/blob/main/Le%20CISO%20face%20%C3%A0%20l'acc%C3%A9l%C3%A9ration%20Dec_2026.pdf)   
 Exec Sum : Le nombre de vulnérabilités a plus que doublé en un an, d'environ 50 000 à plus de 120 000, et une attaque peut aujourd'hui se dérouler en moins de cinq minutes. Cette accélération vient d'agents autonomes qui enchaînent toutes les étapes d'une attaque, plus vite, pour moins cher et à grande échelle. Face à ça, le CISO doit accélérer sur les fondamentaux (security by design, fournisseurs, dépendances critiques) pour se dégager du temps et construire de nouvelles capacités, comme l'automatisation et des préaccords d'isolation négociés à froid avec les métiers. Mais un mandat d'éteindre n'a de sens que si l'activité peut continuer sans le système, ce qui suppose des modes dégradés sur papier, exercés régulièrement, et la maîtrise de ses dépendances pour garder la main sur la décision. <br>
 Le métier de CISO change ainsi de nature : on passe de la protection du système à la garantie de la continuité - même sans le système.
