@@ -32,3 +32,10 @@ Présentation en Français.
 [How to improve your SOC operating model with systemic approach?](https://github.com/tbillaut/Presentations/blob/main/FRANSEC_SOC_SYSTEMIC_APPROACH_V2.pdf)    
 Slidedeck in English.  
 Exec sum : Operational cybersecurity teams are constantly in a race against time. To keep up with the rapidly evolving threat landscape, an efficient and adaptable Security Operations Center (SOC) is essential. Among automation, AI, silos of expertise, capitalizing on knowledge, and other popular ideas, misconceptions about SOC management in 2024 are commonplace. In this session, I set the record straight, debunk myths, and clarify the best practices to bring value to an SOC in 2024. 
+
+
+## Le village by CA / Tech leaders Society - Dec 2026
+
+[Le CISO face à l'accélération](https://github.com/tbillaut/Presentations/blob/main/Le_CISO_face_a_l_acceleration_Dec_2026.pdf)   
+Exec Sum : Le nombre de vulnérabilités a plus que doublé en un an, d'environ 50 000 à plus de 120 000, et une attaque peut aujourd'hui se dérouler en moins de cinq minutes. Cette accélération vient d'agents autonomes qui enchaînent toutes les étapes d'une attaque, plus vite, pour moins cher et à grande échelle. Face à ça, le CISO doit accélérer sur les fondamentaux (security by design, fournisseurs, dépendances critiques) pour se dégager du temps et construire de nouvelles capacités, comme l'automatisation et des préaccords d'isolation négociés à froid avec les métiers. Mais un mandat d'éteindre n'a de sens que si l'activité peut continuer sans le système, ce qui suppose des modes dégradés sur papier, exercés régulièrement, et la maîtrise de ses dépendances pour garder la main sur la décision. <br>
+Le métier de CISO change ainsi de nature : on passe de la protection du système à la garantie de la continuité - même sans le système.
